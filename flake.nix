@@ -2,9 +2,9 @@
   description = "Pi 1.7.0 with Mangrove retry settings injection";
 
   inputs = {
-    nixpkgs.url = "git+https://github.com/NixOS/nixpkgs?rev=3ed67ec0a4d3c7ab4ae1f04f8ee8df07bfa506a2";
-    nixpkgs-darwin-x64.url = "git+https://github.com/NixOS/nixpkgs?rev=c19db427a1fdfc7591c0b0baeb4665dcef2c61da";
-    pi.url = "git+https://github.com/badlogic/pi-mono?rev=fb0fe823539f6d04850f6e34748c01f01f212e1f";
+    nixpkgs.url = "https://github.com/NixOS/nixpkgs/archive/3ed67ec0a4d3c7ab4ae1f04f8ee8df07bfa506a2.tar.gz";
+    nixpkgs-darwin-x64.url = "https://github.com/NixOS/nixpkgs/archive/c19db427a1fdfc7591c0b0baeb4665dcef2c61da.tar.gz";
+    pi.url = "https://github.com/badlogic/pi-mono/archive/fb0fe823539f6d04850f6e34748c01f01f212e1f.tar.gz";
     pi.inputs.nixpkgs.follows = "nixpkgs";
     pi.inputs.nixpkgs-darwin-x64.follows = "nixpkgs-darwin-x64";
   };
